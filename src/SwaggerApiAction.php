@@ -65,7 +65,12 @@ class SwaggerApiAction extends Action
      */
     public $apiKeyParam = 'api_key';
     /**
-     * @var array<string, mixed> The options passed to `Swagger`, Please refer the `Swagger\generate` function
+     * @var array{
+     *     exclude?: list<string>|string|null,
+     *     pattern?: string,
+     *     version?: string,
+     *     logger?: LoggerInterface,
+     * } The options passed to `Swagger`, Please refer the `Swagger\generate` function
      * for more information.
      */
     public $scanOptions = [];
@@ -161,16 +166,9 @@ class SwaggerApiAction extends Action
      */
     protected function getSwagger()
     {
-        /** @var list<string>|string|null $exclude */
         $exclude = ArrayHelper::getValue($this->scanOptions, 'exclude');
-
-        /** @var string $pattern */
-        $pattern = ArrayHelper::getValue($this->scanOptions, 'pattern',  '*.php');
-
-        /** @var string $version */
+        $pattern = ArrayHelper::getValue($this->scanOptions, 'pattern', '*.php');
         $version = ArrayHelper::getValue($this->scanOptions, 'version', OpenApi::VERSION_3_0_0);
-
-        /** @var LoggerInterface $logger */
         $logger = ArrayHelper::getValue($this->scanOptions, 'logger', new CollectingLogger());
 
         $sourceFinder = new SourceFinder($this->scanDir, $exclude, $pattern);

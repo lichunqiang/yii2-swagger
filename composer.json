@@ -20,7 +20,7 @@
   },
   "require-dev": {
     "phpstan/phpstan": "^2.3",
-    "mspirkov/yii2-phpstan": "^0.17"
+    "mspirkov/yii2-phpstan": "^0.21"
   },
   "minimum-stability": "stable",
   "autoload": {
