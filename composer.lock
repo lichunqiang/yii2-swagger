@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3123a4e8ea1e6ea57f869651bb95cbad",
+    "content-hash": "94d9dae97f680fa25345b724a0b32c89",
     "packages": [
         {
             "name": "bower-asset/inputmask",
@@ -1772,16 +1772,16 @@
     "packages-dev": [
         {
             "name": "mspirkov/yii2-phpstan",
-            "version": "0.17.0",
+            "version": "0.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mspirkov/yii2-phpstan.git",
-                "reference": "40dd2195a56ed11bc0243f86a647d9d3a96a8008"
+                "reference": "075d91af145b4c4b4540325c9ea3642f1a1e0a2d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mspirkov/yii2-phpstan/zipball/40dd2195a56ed11bc0243f86a647d9d3a96a8008",
-                "reference": "40dd2195a56ed11bc0243f86a647d9d3a96a8008",
+                "url": "https://api.github.com/repos/mspirkov/yii2-phpstan/zipball/075d91af145b4c4b4540325c9ea3642f1a1e0a2d",
+                "reference": "075d91af145b4c4b4540325c9ea3642f1a1e0a2d",
                 "shasum": ""
             },
             "require": {
@@ -1843,9 +1843,9 @@
             ],
             "support": {
                 "issues": "https://github.com/mspirkov/yii2-phpstan/issues",
-                "source": "https://github.com/mspirkov/yii2-phpstan/tree/0.17.0"
+                "source": "https://github.com/mspirkov/yii2-phpstan/tree/0.21.0"
             },
-            "time": "2026-10-30T18:14:52+00:00"
+            "time": "2026-11-30T12:34:19+00:00"
         },
         {
             "name": "phpstan/phpstan",
@@ -1909,8 +1909,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-28T22:38:53+00:00",
-            "published-time": "2026-10-28T22:39:06+00:00"
+            "time": "2026-10-28T22:38:53+00:00"
         }
     ],
     "aliases": [],
@@ -1920,5 +1919,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }

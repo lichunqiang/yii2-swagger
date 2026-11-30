@@ -13,6 +13,8 @@ parameters:
     mspirkovYii2:
         enableAllRules: false
         enableValidationRules: true
+        aliases:
+            '@bower': vendor/bower-asset
         yiiAppTypes:
             -
                 paths:
